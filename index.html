@@ -1,0 +1,2049 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="description" content="Growth packages for Instagram and TikTok. Professional social engagement services with gradual and safe delivery.">
+    <title>Cancún JBR - Social Growth Packages</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* Global */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --bg-white: #FFFFFF;
+            --bg-light: #F8F9FA;
+            --bg-navy: #1B3A5E;
+            --bg-navy-dark: #0F2A4A;
+            --bg-navy-light: #2D5A8F;
+            --text-dark: #1A1A1A;
+            --text-gray: #4A5568;
+            --text-light-gray: #718096;
+            --accent-blue: #2563EB;
+            --accent-blue-light: #3B82F6;
+            --accent-blue-glow: rgba(37, 99, 235, 0.2);
+            --accent-green: #10B981;
+            --accent-green-glow: rgba(16, 185, 129, 0.3);
+            --border-subtle: rgba(255, 255, 255, 0.3);
+            --glass-bg: rgba(255, 255, 255, 0.25);
+            --glass-border: rgba(255, 255, 255, 0.4);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: url('https://i.imgur.com/HGPEFyg.jpg') center center / cover no-repeat fixed;
+            background-color: var(--bg-navy-dark);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            position: relative;
+            min-height: 100vh;
+            -webkit-background-size: cover;
+            -moz-background-size: cover;
+            -o-background-size: cover;
+            background-size: cover;
+            background-position: center center;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0.85) 50%, rgba(255, 255, 255, 0.8) 100%);
+            z-index: -1;
+            pointer-events: none;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border-bottom: 1px solid var(--glass-border);
+            padding: 1rem 2rem;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+        }
+
+        .header-container {
+            max-width: 1440px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            line-height: 1.2;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-line1 {
+            color: var(--bg-navy);
+            font-weight: 300;
+        }
+
+        .logo-line2 {
+            color: var(--bg-navy);
+            font-weight: 800;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: #0F172A;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        nav a:hover,
+        nav a:focus-visible {
+            color: var(--accent-blue);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--accent-blue), var(--accent-blue-light));
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover::after,
+        nav a:focus-visible::after {
+            width: 100%;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-dark);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Mobile Menu */
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            nav {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--glass-bg);
+                backdrop-filter: blur(20px) saturate(180%);
+                -webkit-backdrop-filter: blur(20px) saturate(180%);
+                border-top: 1px solid var(--glass-border);
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.3s ease;
+            }
+
+            nav.active {
+                max-height: 500px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                padding: 1.5rem 2rem;
+                gap: 1rem;
+            }
+
+            nav a::after {
+                display: none;
+            }
+        }
+
+        /* Hero */
+        #hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            padding: 4rem 2rem;
+        }
+
+        #hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(37, 99, 235, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-label {
+            color: var(--accent-blue);
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin-bottom: 1rem;
+        }
+
+        .hero-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(2rem, 5vw, 4rem);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            color: #0F172A;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.1rem, 2vw, 1.5rem);
+            color: #1E293B;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+            font-weight: 600;
+        }
+
+        .hero-description {
+            font-size: 1rem;
+            color: #334155;
+            max-width: 600px;
+            margin: 0 auto 2.5rem;
+            font-weight: 500;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: var(--accent-green);
+            color: var(--text-white);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px var(--accent-green-glow);
+        }
+
+        .btn-primary:hover,
+        .btn-primary:focus-visible {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 30px var(--accent-green-glow);
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--accent-blue);
+        }
+
+        .stat-number.counting {
+            animation: none;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: #475569;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 600;
+        }
+
+        /* Section Headers */
+        .section {
+            padding: 5rem 2rem;
+            max-width: 1440px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-label {
+            color: var(--accent-blue);
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1rem;
+            color: var(--bg-navy);
+        }
+
+        .section-title .accent {
+            color: var(--accent-blue);
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-gray);
+            max-width: 700px;
+            margin: 0 auto;
+            font-weight: 400;
+        }
+
+        /* Product Sections */
+        .product-section {
+            margin-bottom: 6rem;
+        }
+
+        .product-category {
+            margin-bottom: 4rem;
+        }
+
+        .category-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 2rem;
+            padding-left: 1rem;
+            border-left: 4px solid var(--accent-blue);
+            color: var(--bg-navy);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        /* Product Cards */
+        .product-card {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border: 2px solid rgba(255, 255, 255, 0.7);
+            border-radius: 24px;
+            padding: 2rem;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 12px 40px 0 rgba(37, 99, 235, 0.2), 0 4px 16px 0 rgba(31, 38, 135, 0.15), 0 0 25px rgba(37, 99, 235, 0.1);
+            opacity: 0;
+            transform: translateY(50px);
+        }
+
+        .product-card.visible {
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, var(--accent-blue-glow) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .product-card::after {
+            content: 'FOR SALE';
+            position: absolute;
+            top: 1rem;
+            right: -2.5rem;
+            background: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-blue-light) 100%);
+            color: var(--bg-white);
+            font-size: 0.7rem;
+            font-weight: 800;
+            padding: 0.3rem 3rem;
+            transform: rotate(45deg);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+            letter-spacing: 0.1em;
+        }
+
+        .product-card:hover {
+            transform: translateY(-12px) scale(1.03);
+            border-color: var(--accent-blue);
+            border-width: 3px;
+            box-shadow: 0 24px 80px rgba(37, 99, 235, 0.4), 0 12px 40px 0 rgba(31, 38, 135, 0.3), 0 0 40px rgba(37, 99, 235, 0.2);
+        }
+
+        .product-card:hover::before {
+            opacity: 1;
+        }
+
+        .product-card-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .product-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-blue-light) 100%);
+            color: var(--bg-white);
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            border: none;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+        }
+
+        /* Badge Colors - Different for each product type */
+        .product-badge[data-badge="likes"] {
+            background: linear-gradient(135deg, #E4405F 0%, #F77737 100%);
+            box-shadow: 0 4px 12px rgba(231, 64, 95, 0.3);
+        }
+
+        .product-badge[data-badge="followers"] {
+            background: linear-gradient(135deg, #833AB4 0%, #FD1D1D 100%);
+            box-shadow: 0 4px 12px rgba(131, 58, 180, 0.3);
+        }
+
+        .product-badge[data-badge="reels"] {
+            background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+        }
+
+        .product-badge[data-badge="comments"] {
+            background: linear-gradient(135deg, #06B6D4 0%, #3B82F6 100%);
+            box-shadow: 0 4px 12px rgba(6, 182, 212, 0.3);
+        }
+
+        .product-badge[data-badge="repost"] {
+            background: linear-gradient(135deg, #F59E0B 0%, #EF4444 100%);
+            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+        }
+
+        .product-badge[data-badge="tiktok-followers"],
+        .product-badge[data-badge="tiktok-likes"],
+        .product-badge[data-badge="tiktok-shares"] {
+            background: linear-gradient(135deg, #000000 0%, #FE2C55 50%, #25F4EE 100%);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+        }
+
+        .product-image-placeholder {
+            width: 100%;
+            height: 180px;
+            background: linear-gradient(135deg, rgba(229, 9, 20, 0.2) 0%, rgba(255, 140, 0, 0.1) 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(229, 9, 20, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-image-placeholder::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, var(--accent-red-glow) 0%, transparent 70%);
+            animation: pulse 3s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+
+        .product-image-placeholder span {
+            position: relative;
+            z-index: 1;
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            border-radius: 16px;
+            margin-bottom: 1.5rem;
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px) saturate(180%);
+            -webkit-backdrop-filter: blur(15px) saturate(180%);
+            border: 1px solid var(--glass-border);
+            padding: 1.5rem;
+            box-shadow: 0 4px 16px 0 rgba(31, 38, 135, 0.1);
+        }
+
+        .product-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 0.75rem;
+            line-height: 1.3;
+            color: #0F172A;
+            text-shadow: none;
+        }
+
+        .product-description {
+            font-size: 0.95rem;
+            color: #1E293B;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+
+        .product-price {
+            font-size: 1.1rem;
+            color: var(--text-gray);
+            font-weight: 500;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .product-features {
+            list-style: none;
+            margin-bottom: 1.5rem;
+        }
+
+        .product-features li {
+            font-size: 0.9rem;
+            color: var(--text-gray);
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+            font-weight: 500;
+        }
+
+        .product-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent-blue);
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .btn-secondary {
+            display: block;
+            width: 100%;
+            padding: 1rem 1.5rem;
+            background: linear-gradient(135deg, var(--accent-green) 0%, #059669 100%);
+            color: var(--bg-white);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            border: 2px solid transparent;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-secondary::before {
+            content: '💬';
+            margin-right: 0.5rem;
+        }
+
+        .btn-secondary:hover,
+        .btn-secondary:focus-visible {
+            background: linear-gradient(135deg, #059669 0%, var(--accent-green) 100%);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.5);
+        }
+
+        /* How It Works */
+        #proceso {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border-radius: 30px;
+            margin: 3rem auto;
+            max-width: 1400px;
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .step-card {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .step-number {
+            font-family: 'Poppins', sans-serif;
+            font-size: 4rem;
+            font-weight: 800;
+            color: var(--accent-blue);
+            opacity: 0.2;
+            line-height: 1;
+            margin-bottom: 1rem;
+        }
+
+        .step-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 1.5rem;
+            background: rgba(37, 99, 235, 0.1);
+            border: 2px solid rgba(37, 99, 235, 0.3);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .step-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--bg-navy);
+        }
+
+        .step-description {
+            font-size: 0.95rem;
+            color: var(--text-gray);
+            line-height: 1.6;
+            font-weight: 400;
+        }
+
+        /* FAQ */
+        #faq {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border-radius: 30px;
+            margin: 3rem auto;
+            max-width: 1400px;
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: var(--accent-blue-light);
+            box-shadow: 0 4px 20px rgba(37, 99, 235, 0.15);
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+            color: var(--bg-navy);
+        }
+
+        .faq-question::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--accent-blue);
+            transition: transform 0.3s ease;
+            font-weight: 300;
+        }
+
+        .faq-item.active .faq-question::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer-content {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--text-gray);
+            line-height: 1.6;
+            font-weight: 400;
+        }
+
+        /* Final CTA */
+        #contacto {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border-radius: 30px;
+            position: relative;
+            padding: 6rem 2rem;
+            text-align: center;
+            margin: 3rem auto;
+            max-width: 1400px;
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+        }
+
+        #contacto::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(37, 99, 235, 0.1) 0%, transparent 70%);
+            pointer-events: none;
+            border-radius: 30px;
+        }
+
+        .contact-content {
+            max-width: 700px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+
+        /* Footer */
+        footer {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border-top: 1px solid var(--glass-border);
+            padding: 3rem 2rem 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-container {
+            max-width: 1440px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-logo {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 1.3rem;
+            line-height: 1.2;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer-logo-line1 {
+            color: var(--bg-navy);
+            font-weight: 300;
+        }
+
+        .footer-logo-line2 {
+            color: var(--bg-navy);
+            font-weight: 800;
+        }
+
+        .footer-tagline {
+            font-size: 0.85rem;
+            color: var(--text-gray);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 500;
+        }
+
+        .footer-section h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 1rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: var(--text-gray);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent-blue);
+        }
+
+        .footer-legal {
+            font-size: 0.8rem;
+            color: var(--text-gray);
+            line-height: 1.6;
+            font-weight: 400;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid var(--glass-border);
+            color: var(--text-gray);
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        /* Responsive - Mobile First Approach */
+        
+        /* Mobile Background Fix - iOS and Android */
+        @media (max-width: 1024px) {
+            body {
+                background-attachment: fixed;
+                background-position: center center;
+                background-size: cover;
+                -webkit-background-size: cover;
+                -moz-background-size: cover;
+                -o-background-size: cover;
+            }
+        }
+
+        /* Extra Small Devices (phones, 480px and down) */
+        @media (max-width: 480px) {
+            header {
+                padding: 0.75rem 1rem;
+            }
+
+            .logo {
+                font-size: 1rem;
+                letter-spacing: 0.1em;
+            }
+
+            .hero-title {
+                font-size: 1.8rem;
+                margin-bottom: 1rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .hero-description {
+                font-size: 0.9rem;
+            }
+
+            .section {
+                padding: 2rem 1rem;
+            }
+
+            .section-title {
+                font-size: 1.6rem;
+            }
+
+            .section-subtitle {
+                font-size: 0.95rem;
+            }
+
+            .product-card {
+                padding: 1.25rem;
+            }
+
+            .product-title {
+                font-size: 1.2rem;
+            }
+
+            .product-description {
+                font-size: 0.85rem;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                padding: 0.875rem 1.5rem;
+                font-size: 0.95rem;
+            }
+
+            .hero-stats {
+                gap: 1.5rem;
+                flex-direction: column;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+                gap: 1.25rem;
+            }
+
+            .steps-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .faq-item {
+                padding: 1rem;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+                text-align: center;
+            }
+        }
+
+        /* Small Devices (landscape phones, 481px to 768px) */
+        @media (min-width: 481px) and (max-width: 768px) {
+            .section {
+                padding: 3rem 1.5rem;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .hero-stats {
+                gap: 2rem;
+                flex-wrap: wrap;
+            }
+
+            .steps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .logo {
+                font-size: 1.3rem;
+            }
+
+            .product-card {
+                padding: 1.5rem;
+            }
+        }
+
+        /* Medium Devices (tablets, 769px to 1024px) */
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .section {
+                padding: 4rem 2rem;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.75rem;
+            }
+
+            .hero-stats {
+                gap: 3rem;
+            }
+
+            .steps-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-container {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2.5rem;
+            }
+
+            .product-card {
+                padding: 1.75rem;
+            }
+        }
+
+        /* Large Devices (desktops, 1025px to 1440px) */
+        @media (min-width: 1025px) and (max-width: 1440px) {
+            .container {
+                max-width: 1200px;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 2rem;
+            }
+        }
+
+        /* Extra Large Devices (large desktops, 1441px to 1920px) */
+        @media (min-width: 1441px) and (max-width: 1920px) {
+            .container {
+                max-width: 1400px;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 2.5rem;
+            }
+
+            .section {
+                padding: 6rem 3rem;
+            }
+        }
+
+        /* Ultra Wide / TV Screens (1921px and up) */
+        @media (min-width: 1921px) {
+            .container {
+                max-width: 1600px;
+                margin: 0 auto;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 3rem;
+            }
+
+            .section {
+                padding: 8rem 4rem;
+            }
+
+            .hero-title {
+                font-size: 5rem;
+            }
+
+            .section-title {
+                font-size: 3.5rem;
+            }
+
+            .product-card {
+                padding: 3rem;
+            }
+
+            .product-title {
+                font-size: 2rem;
+            }
+        }
+
+        /* Landscape Orientation */
+        @media (orientation: landscape) and (max-height: 600px) {
+            .hero {
+                padding: 2rem 0;
+            }
+
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .section {
+                padding: 2rem 1.5rem;
+            }
+        }
+
+        /* High DPI / Retina Displays */
+        @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+            .product-image {
+                image-rendering: -webkit-optimize-contrast;
+                image-rendering: crisp-edges;
+            }
+        }
+
+        /* Touch Device Optimizations */
+        @media (hover: none) and (pointer: coarse) {
+            .btn-primary,
+            .btn-secondary {
+                min-height: 44px;
+                min-width: 44px;
+            }
+
+            nav ul li a {
+                padding: 1rem;
+            }
+
+            .faq-question {
+                padding: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-line1">CANCUN</span><span class="logo-line2"> JBR</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#instagram">Instagram</a></li>
+                    <li><a href="#tiktok">TikTok</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contacto">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <div class="hero-label">Social Growth Services</div>
+            <h1 class="hero-title">
+                Boost Your Presence<br>on Social Media
+            </h1>
+            <p class="hero-subtitle">
+                with growth packages ready to scale.
+            </p>
+            <p class="hero-description">
+                We offer specific growth packages for Instagram and TikTok, with gradual delivery and a safe approach. All our services are customizable and designed for brands, creators, and businesses seeking real results.
+            </p>
+            <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-primary">Get Started via WhatsApp</a>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Brands Trusted</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">2M+</div>
+                    <div class="stat-label">Impressions</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">99%</div>
+                    <div class="stat-label">Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Services -->
+    <section id="instagram" class="section product-section">
+        <div class="section-header">
+            <div class="section-label">Premium Services</div>
+            <h2 class="section-title"><span class="accent">Instagram</span> Packages</h2>
+            <p class="section-subtitle">
+                All packages are customizable and delivered gradually to ensure your account's security. Real growth oriented to professional accounts and brands.
+            </p>
+        </div>
+
+        <!-- Instagram Likes -->
+        <div class="product-category">
+            <h3 class="category-title">Instagram Likes</h3>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge">IG Likes</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">❤️ 5.000 Instagram Likes</h4>
+                        <p class="product-description">
+                            Increase engagement on your posts with high-quality likes. Gradual and safe delivery, ideal for boosting your most important posts.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge">IG Likes</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">❤️ 10.000 Instagram Likes</h4>
+                        <p class="product-description">
+                            Boost your presence with higher engagement volume. Perfect for growing brands and product launches.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge">IG Likes</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">❤️ 50.000 Instagram Likes</h4>
+                        <p class="product-description">
+                            Advanced package for established accounts seeking significant impact on their engagement and organic reach.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge">IG Likes</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">❤️ 100.000 Instagram Likes</h4>
+                        <p class="product-description">
+                            The maximum package for influencers and brands seeking exponential growth with maximum security and quality.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge">IG Likes</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">❤️ CUSTOM Instagram Likes</h4>
+                        <p class="product-description">
+                            Completely customized package. Quantity and delivery speed are adjusted according to your specific needs and brand objectives.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Instagram Followers -->
+        <div class="product-category">
+            <h3 class="category-title">Instagram Followers</h3>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="followers">IG Followers</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">👥 5.000 Instagram Followers</h4>
+                        <p class="product-description">
+                            Solid follower base to start your growth. Ideal for new accounts or developing brands.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="followers">IG Followers</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">👥 10.000 Instagram Followers</h4>
+                        <p class="product-description">
+                            Consistent growth to establish yourself as a reference account in your niche. Perfect for creators and brands.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="followers">IG Followers</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">👥 25.000 Instagram Followers</h4>
+                        <p class="product-description">
+                            Significant push towards micro-influencer level. Ideal for brands seeking greater credibility and reach.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="followers">IG Followers</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">👥 50.000 Instagram Followers</h4>
+                        <p class="product-description">
+                            Advanced package to position yourself as an established influencer. Greater credibility and collaboration opportunities.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="followers">IG Followers</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">👥 100.000 Instagram Followers</h4>
+                        <p class="product-description">
+                            The maximum package to achieve macro-influencer status. Complete transformation of your digital presence.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="followers">IG Followers</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">👥 CUSTOM Instagram Followers</h4>
+                        <p class="product-description">
+                            Plan completely adapted to your objectives. Quantity, speed, and strategy customized according to your brand vision.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Instagram Reels Views -->
+        <div class="product-category">
+            <h3 class="category-title">Instagram Reels Views</h3>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="reels">Reels Views</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">🎬 50.000 Instagram Reels Views</h4>
+                        <p class="product-description">
+                            Boost your Reels to the algorithm. Perfect for viral content and increasing your visibility on the platform.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="reels">Reels Views</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">🎬 100.000 Instagram Reels Views</h4>
+                        <p class="product-description">
+                            Greater impact for your most important Reels. Ideal for product launches or strategic content.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="reels">Reels Views</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">🎬 300.000 Instagram Reels Views</h4>
+                        <p class="product-description">
+                            Advanced package for content seeking massive reach. Perfect for brands wanting to stand out on Reels.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="reels">Reels Views</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">🎬 500.000 Instagram Reels Views</h4>
+                        <p class="product-description">
+                            Massive impact for your strategic Reels. Ideal for launch campaigns or high-value content.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="reels">Reels Views</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">🎬 1.000.000 Instagram Reels Views</h4>
+                        <p class="product-description">
+                            The maximum package to reach millions of views. Perfect for influencers and brands seeking viral status.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="reels">Reels Views</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">🎬 CUSTOM Instagram Reels Views</h4>
+                        <p class="product-description">
+                            Personalized plan according to your reach objectives. Quantity and speed completely adaptable to your strategy.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Instagram Comments -->
+        <div class="product-category">
+            <h3 class="category-title">Instagram Comments</h3>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="comments">IG Comments</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">💬 50 Instagram Comments</h4>
+                        <p class="product-description">
+                            Increase interaction with authentic comments. Perfect for improving engagement and credibility of your posts.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="comments">IG Comments</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">💬 100 Instagram Comments</h4>
+                        <p class="product-description">
+                            Higher volume of comments for important posts. Ideal for launches and strategic content.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="comments">IG Comments</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">💬 500 Instagram Comments</h4>
+                        <p class="product-description">
+                            Advanced package to generate massive discussion around your content. Perfect for increasing participation.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="comments">IG Comments</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">💬 1.000 Instagram Comments</h4>
+                        <p class="product-description">
+                            The maximum package to generate massive engagement through comments. Ideal for viral content or important campaigns.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="comments">IG Comments</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">💬 CUSTOM Instagram Comments</h4>
+                        <p class="product-description">
+                            Personalized comment plan according to your needs. Quantity and type of comments adapted to your brand strategy.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Instagram Repost -->
+        <div class="product-category">
+            <h3 class="category-title">Instagram Repost</h3>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="repost">IG Repost</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">🔄 5.000 Instagram Repost</h4>
+                        <p class="product-description">
+                            Increase the virality of your posts with strategic reposts. Perfect for amplifying the reach of your content.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="repost">IG Repost</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">🔄 10.000 Instagram Repost</h4>
+                        <p class="product-description">
+                            Greater impact with significant volume of reposts. Ideal for content seeking massive reach.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="repost">IG Repost</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">🔄 50.000 Instagram Repost</h4>
+                        <p class="product-description">
+                            Advanced package to generate massive reposts. Perfect for brands seeking to maximize their content visibility.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="repost">IG Repost</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">🔄 100.000 Instagram Repost</h4>
+                        <p class="product-description">
+                            The maximum package to achieve massive reposts. Ideal for launch campaigns or high strategic value content.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="repost">IG Repost</span>
+                        <img src="https://i.imgur.com/H6cwtP9.png" alt="Instagram" class="product-image">
+                        <h4 class="product-title">🔄 CUSTOM Instagram Repost</h4>
+                        <p class="product-description">
+                            Personalized repost plan according to your objectives. Quantity and speed completely adaptable to your brand strategy.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TikTok Services -->
+    <section id="tiktok" class="section product-section">
+        <div class="section-header">
+            <div class="section-label">Premium Services</div>
+            <h2 class="section-title"><span class="accent">TikTok</span> Packages</h2>
+            <p class="section-subtitle">
+                Strategic growth for TikTok with gradual and safe delivery. All packages are customizable and designed for creators and brands seeking to stand out on the platform.
+            </p>
+        </div>
+
+        <!-- TikTok Followers -->
+        <div class="product-category">
+            <h3 class="category-title">TikTok Followers</h3>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-followers">TT Followers</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">👥 5.000 TikTok Followers</h4>
+                        <p class="product-description">
+                            Solid follower base to start your growth on TikTok. Ideal for new creators or brands starting on the platform.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-followers">TT Followers</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">👥 10.000 TikTok Followers</h4>
+                        <p class="product-description">
+                            Consistent growth to establish yourself as a reference creator. Perfect for developing influencers.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-followers">TT Followers</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">👥 25.000 TikTok Followers</h4>
+                        <p class="product-description">
+                            Significant push towards micro-influencer level on TikTok. Greater credibility and collaboration opportunities.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-followers">TT Followers</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">👥 50.000 TikTok Followers</h4>
+                        <p class="product-description">
+                            Advanced package to position yourself as an established influencer on TikTok. Access to better brand opportunities.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-followers">TT Followers</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">👥 100.000 TikTok Followers</h4>
+                        <p class="product-description">
+                            The maximum package to achieve macro-influencer status on TikTok. Complete transformation of your presence on the platform.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-followers">TT Followers</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">👥 CUSTOM TikTok Followers</h4>
+                        <p class="product-description">
+                            Plan completely adapted to your TikTok objectives. Quantity, speed, and strategy customized according to your vision.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TikTok Likes -->
+        <div class="product-category">
+            <h3 class="category-title">TikTok Likes</h3>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-likes">TT Likes</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">❤️ 5.000 TikTok Likes</h4>
+                        <p class="product-description">
+                            Increase engagement on your videos with high-quality likes. Gradual and safe delivery to boost your content.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-likes">TT Likes</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">❤️ 10.000 TikTok Likes</h4>
+                        <p class="product-description">
+                            Boost your presence with higher engagement volume. Perfect for strategic videos and launches.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-likes">TT Likes</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">❤️ 50.000 TikTok Likes</h4>
+                        <p class="product-description">
+                            Advanced package for established accounts seeking significant impact on their engagement and organic reach.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-likes">TT Likes</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">❤️ 100.000 TikTok Likes</h4>
+                        <p class="product-description">
+                            The maximum package for influencers and brands seeking exponential growth with maximum security and quality.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-likes">TT Likes</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">❤️ CUSTOM TikTok Likes</h4>
+                        <p class="product-description">
+                            Paquete completamente personalizado. La cantidad y velocidad de entrega se ajustan según tus necesidades específicas y objetivos.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TikTok Shares & Saves -->
+        <div class="product-category">
+            <h3 class="category-title">TikTok Shares & Saves</h3>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-shares">TT Shares</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">📤 5.000 TikTok Shares & Saves</h4>
+                        <p class="product-description">
+                            Increase the virality of your videos with strategic shares and saves. Perfect for amplifying the reach of your content.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-shares">TT Shares</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">📤 10.000 TikTok Shares & Saves</h4>
+                        <p class="product-description">
+                            Greater impact with significant volume of shares and saves. Ideal for content seeking massive reach.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-shares">TT Shares</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">📤 50.000 TikTok Shares & Saves</h4>
+                        <p class="product-description">
+                            Advanced package to generate massive shares and saves. Perfect for brands seeking to maximize their content virality.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-shares">TT Shares</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">📤 100.000 TikTok Shares & Saves</h4>
+                        <p class="product-description">
+                            The maximum package to achieve massive shares and saves. Ideal for launch campaigns or high strategic value content.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card-content">
+                        <span class="product-badge" data-badge="tiktok-shares">TT Shares</span>
+                        <img src="https://i.imgur.com/4eKVeU4.png" alt="TikTok" class="product-image">
+                        <h4 class="product-title">📤 CUSTOM TikTok Shares & Saves</h4>
+                        <p class="product-description">
+                            Personalized shares and saves plan according to your objectives. Quantity and speed completely adaptable to your brand strategy.
+                        </p>
+                        <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-secondary">Contact via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="proceso" class="section">
+        <div class="section-header">
+            <div class="section-label">Our Process</div>
+            <h2 class="section-title">How It <span class="accent">Works</span></h2>
+            <p class="section-subtitle">
+                A simple and transparent process designed to ensure safe and effective results.
+            </p>
+        </div>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-number">01</div>
+                <div class="step-icon">💬</div>
+                <h3 class="step-title">Tell Us Your Goal</h3>
+                <p class="step-description">
+                    Tell us what you want to grow, on which platform, in which country or region, and what your specific objectives are.
+                </p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">02</div>
+                <div class="step-icon">🎯</div>
+                <h3 class="step-title">We Choose the Ideal Package</h3>
+                <p class="step-description">
+                    Together we adjust quantities and delivery speed according to your needs and the type of account you manage.
+                </p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">03</div>
+                <div class="step-icon">⚡</div>
+                <h3 class="step-title">We Execute with Gradual Delivery</h3>
+                <p class="step-description">
+                    We constantly monitor the process, ensuring everything is gradual and safe for your account. Continuous support included.
+                </p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">04</div>
+                <div class="step-icon">📈</div>
+                <h3 class="step-title">We Optimize Results</h3>
+                <p class="step-description">
+                    We adjust strategies in real-time to maximize impact and ensure you reach your objectives effectively.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+        <div class="section-header">
+            <div class="section-label">Frequently Asked Questions</div>
+            <h2 class="section-title">FAQ</h2>
+            <p class="section-subtitle">
+                We answer the most common questions about our social growth services.
+            </p>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item">
+                <div class="faq-question">Is the growth safe for my account?</div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Yes, all our services use gradual delivery to ensure maximum security. We work with real profiles and respect the natural limits of the platforms. We never use methods that could put your account at risk.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How long does it take to see results?</div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Results begin to appear gradually from the first day. The total time depends on the package chosen and the agreed delivery speed, which is always adjusted to your needs and your account's security.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Can I request a completely customized plan?</div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Absolutely. All our services are customizable. We offer CUSTOM packages where we adjust quantity, delivery speed, region, and strategy according to your specific objectives. Contact via WhatsApp to design your ideal plan.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you work with agencies and resellers?</div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Yes, we work with marketing agencies, resellers, and managers of multiple accounts. We offer special conditions for large volumes and long-term plans. Contact us to learn about our collaboration options.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What payment methods do you accept?</div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        We accept multiple payment methods depending on the region. Contact via WhatsApp to learn about available options in your country and get information about personalized pricing.
+                    </div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you offer a guarantee if results are not met?</div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        Yes, we guarantee complete delivery according to what was agreed in the package. If there is any interruption or problem during the process, we work with you to resolve it and ensure you receive the complete service.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA / Contact -->
+    <section id="contacto" class="section">
+        <div class="contact-content">
+            <h2 class="section-title">Ready to Scale Your Brand?</h2>
+            <p class="section-subtitle">
+                All our packages are configurable and management is done completely via WhatsApp. Contact us to design the ideal plan for your objectives.
+            </p>
+            <a href="https://wa.me/17862955888" target="_blank" rel="noopener noreferrer" class="btn-primary">Get Started via WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <span class="footer-logo-line1">CANCUN</span><span class="footer-logo-line2"> JBR</span>
+                </div>
+                <p class="footer-tagline">Marketing & Social Growth Agency</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#instagram">Instagram</a></li>
+                    <li><a href="#tiktok">TikTok</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contacto">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <p class="footer-legal">
+                    All services are for promotional purposes. We are not affiliated with Instagram, TikTok, or any other platform. Services are provided under agreed terms and conditions.
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Cancún JBR. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+
+        menuToggle.addEventListener('click', function() {
+            mainNav.classList.toggle('active');
+        });
+
+        // Close menu when clicking a link
+        const navLinks = document.querySelectorAll('nav a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                mainNav.classList.remove('active');
+            });
+        });
+
+        // FAQ Accordion
+        const faqItems = document.querySelectorAll('.faq-item');
+
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', function() {
+                const isActive = item.classList.contains('active');
+                
+                // Close all FAQ items
+                faqItems.forEach(faqItem => {
+                    faqItem.classList.remove('active');
+                });
+                
+                // Open clicked item if it wasn't active
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // Scroll Animation for Product Cards
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, index * 100);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe all product cards
+        document.querySelectorAll('.product-card').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Number Counter Animation
+        function animateValue(element, start, end, suffix, duration) {
+            let startTimestamp = null;
+            const step = (timestamp) => {
+                if (!startTimestamp) startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                const easeOutQuart = 1 - Math.pow(1 - progress, 4);
+                const current = Math.floor(easeOutQuart * (end - start) + start);
+                element.textContent = current + suffix;
+                if (progress < 1) {
+                    window.requestAnimationFrame(step);
+                } else {
+                    element.textContent = end + suffix;
+                }
+            };
+            window.requestAnimationFrame(step);
+        }
+
+        // Start counter animation when page loads (stats are in hero section)
+        document.addEventListener('DOMContentLoaded', function() {
+            setTimeout(() => {
+                const statNumbers = document.querySelectorAll('.stat-number');
+                statNumbers.forEach(stat => {
+                    const originalText = stat.textContent.trim();
+                    if (originalText.includes('50+')) {
+                        animateValue(stat, 0, 50, '+', 2000);
+                    } else if (originalText.includes('99%')) {
+                        animateValue(stat, 0, 99, '%', 2000);
+                    }
+                    // 2M+ stays as is, no animation needed
+                });
+            }, 500);
+        });
+    </script>
+</body>
+</html>
